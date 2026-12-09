@@ -1,0 +1,2 @@
+# app-ads.txt for Nazmiye Bağcı
+# Ad network lines will be added here.
